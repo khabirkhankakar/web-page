@@ -1,0 +1,133 @@
+
+/* General setting */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf3fa;
+}
+
+header {
+    background-color:blue;
+    color: white;
+    padding: 8px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #07558a;
+}
+
+header h1 {
+    font-size: 20px;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+nav a {
+    display: inline-block;
+    padding: 7px 16px;
+    text-decoration: none;
+    background-color: #0879e8;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: capitalize;
+}
+nav a:hover {
+    background-color: #ffffff;
+    color: #07558a;
+}
+
+main {
+    display: flex;
+    gap: 22px;
+    padding: 13px 25px 18px;
+    align-items: center;
+    min-height: 140px;
+
+    background-color:white;
+}
+
+.about {
+    flex: 1.2;
+    padding: 10px 15px;
+}
+
+.about h2 {
+    color: #07558a;
+    font-size: 26px;
+    margin: 0 0 5px;
+    text-transform: capitalize;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.hobbies {
+    flex: 0.8;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: 1px solid #d3e6f3;
+    min-height: 108px;
+}
+
+.hobbies h3 {
+    color: #07558a;
+    margin: 0 0 8px;
+    font-size: 17px;
+    text-transform: capitalize;
+}
+
+.timetable {
+    flex: 1.2;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 8px 18px;
+    border-radius: 12px;
+    border: 1px solid #d3e6f3;
+}
+
+.timetable h3 {
+    color: #07558a;
+    margin: 0 0 5px;
+    font-size: 17px;
+    text-transform: capitalize;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 12px;
+    background-color: white;
+}
+
+th {
+    background-color: #0879d1;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 4px;
+}
+
+footer {
+    background-color:blue;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
